@@ -1,4 +1,4 @@
-<a href="https://iro007dev.github.io"><img src="https://iro007dev.github.io/readme/banniere.svg?v=20" alt="Salut, je suis Iro007, développeur web et mobile à Goma" width="100%"></a>
+<a href="https://iro007dev.github.io"><img src="https://iro007dev.github.io/readme/banniere.svg?v=21" alt="Salut, je suis Iro007, développeur web et mobile à Goma" width="100%"></a>
 
 <img src="https://iro007dev.github.io/readme/technos.svg?v=20" alt="React, TypeScript, Flutter, Supabase, PostgreSQL, PostGIS, Vite, MapLibre, LiveKit, Web Push, Capacitor, Vercel, Android, Hyprland" width="100%">
 
@@ -13,7 +13,7 @@
 
 <img src="https://iro007dev.github.io/readme/titre-apropos.svg?v=20" alt="01 · À propos" width="100%">
 
-<img src="https://iro007dev.github.io/readme/terminal.svg?v=20" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, APOCALIPS, Tokimy, Rice. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://iro007dev.github.io/readme/terminal.svg?v=21" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, APOCALIPS, Tokimy, Rice, Hibiki. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -59,7 +59,11 @@
 
 <p align="center"><a href="https://iro007dev.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
 
-<p align="center"><sub>Code de Zunga, de Young Mangaka et de Tokimy ouvert ; les autres en privé, montrés sur demande.</sub></p>
+<a href="https://github.com/iro007dev/hibiki"><img src="https://iro007dev.github.io/readme/hibiki.svg?v=21" alt="Hibiki : lecteur de musique hors ligne pour Linux, avec paroles synchronisées, compteur d'écoutes et un style de disque japonais et de manga ; logiciel libre" width="100%"></a>
+
+<p align="center"><a href="https://github.com/iro007dev/hibiki"><b>Voir Hibiki et son code &rarr;</b></a></p>
+
+<p align="center"><sub>Code de Zunga, de Young Mangaka, de Tokimy et de Hibiki ouvert ; les autres en privé, montrés sur demande.</sub></p>
 
 <br>
 

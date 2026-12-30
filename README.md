@@ -13,7 +13,7 @@
 
 <img src="https://iro007dev.github.io/readme/titre-apropos.svg?v=20" alt="01 · À propos" width="100%">
 
-<img src="https://iro007dev.github.io/readme/terminal.svg?v=21" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, APOCALIPS, Tokimy, Rice, Hibiki. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
+<img src="https://iro007dev.github.io/readme/terminal.svg?v=22" alt="whoami : Iro007, développeur web et mobile basé à Goma. Des applis qui tiennent le terrain : réseau qui coupe, téléphones modestes, mobile money. Projets : Kitty, Kimy, Estory, Zunga, Jimky, Young Mangaka, Osselet, APOCALIPS, Tokimy, Rice, Tomiko, Hibiki. Setup : CachyOS, Hyprland, widgets QML maison. Ouvert aux collaborations." width="100%">
 
 <br><br>
 
@@ -58,6 +58,10 @@
 <a href="https://iro007dev.github.io/#rice"><img src="https://iro007dev.github.io/readme/rice.svg?v=20" alt="Mon bureau : rice Linux sous Hyprland, widgets QML maison (météo, tâches, paroles, agenda, système, GitHub), texte lisible sur 151 fonds d'écran" width="100%"></a>
 
 <p align="center"><a href="https://iro007dev.github.io/#rice"><b>Voir mon bureau &rarr;</b></a></p>
+
+<a href="https://iro007dev.github.io/#tomiko"><img src="https://iro007dev.github.io/readme/tomiko.svg?v=22" alt="Tomiko : la mascotte de mon bureau Linux ; elle grimpe sur l'horloge, discute, danse au rythme de la musique et commente les animes sans spoiler" width="100%"></a>
+
+<p align="center"><a href="https://iro007dev.github.io/#tomiko"><b>Rencontrer Tomiko &rarr;</b></a> &nbsp;·&nbsp; outil personnel, personnage du jeu Arknights © Hypergryph</p>
 
 <a href="https://github.com/iro007dev/hibiki"><img src="https://iro007dev.github.io/readme/hibiki.svg?v=21" alt="Hibiki : lecteur de musique hors ligne pour Linux, avec paroles synchronisées, compteur d'écoutes et un style de disque japonais et de manga ; logiciel libre" width="100%"></a>
 

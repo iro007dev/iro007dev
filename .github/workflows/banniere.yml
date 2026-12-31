@@ -1,0 +1,29 @@
+name: Bannière à jour
+
+# GitHub garde les images du README en mémoire : quand la bannière du portfolio
+# change, on change son numéro de version (?v=) pour qu'il la recharge.
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: banniere
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsSL --retry 3 -o /tmp/banniere.svg "https://iro007dev.github.io/readme/banniere.svg?t=$(date +%s)"
+          v=$(sha256sum /tmp/banniere.svg | cut -c1-8)
+          sed -i -E "s/banniere\.svg\?v=[0-9a-f]+/banniere.svg?v=$v/" README.md
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Bannière mise à jour automatiquement"
+          git push
